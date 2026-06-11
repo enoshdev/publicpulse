@@ -1,0 +1,6 @@
+{
+  "name": "PulsePath.ai",
+  "description": "Immersive 3D carbon tracing data-visualization command center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
