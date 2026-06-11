@@ -1,20 +1,25 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🌍 PulsePath.ai 
+**The True Cost of Tomorrow.**
 
-# Run and deploy your AI Studio app
+[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Project-00E5FF?style=for-the-badge)](https://publicpulse-five.vercel.app/)
 
-This contains everything you need to run your app locally.
+PulsePath is a next-generation, deeply immersive 3D web application engineered to visualize the hidden global supply chains and carbon footprints of everyday products. Built with high-end glassmorphism UI and procedural WebGL geometry, it transforms complex environmental data into a breathtaking cinematic experience.
 
-View your app in AI Studio: https://ai.studio/apps/b0c1c7a3-7202-4b9f-9fce-d65037fb6ced
+## ✨ Core Features
+* **Interactive 3D Aether-Core Globe:** A procedural, fully draggable wireframe Earth built with React Three Fiber.
+* **Cinematic Data Sequencing:** Staggered, Apple VisionOS-style glassmorphism cards that reveal supply chain extraction, global transit, and final carbon penalties.
+* **Real-Time Data Parsing:** Converts complex regional variance and logistics data into simple, easy-to-read metrics (e.g., converting kg of CO2 into miles driven).
+* **Bulletproof Rendering:** Engineered using ultra-clean Framer Motion and Tailwind CSS to guarantee high-FPS transitions without WebGL pipeline crashes.
 
-## Run Locally
+## 🛠️ Tech Stack
+* **Frontend Framework:** React (Vite) + TypeScript
+* **3D Engine:** `@react-three/fiber` & `@react-three/drei`
+* **Animation & Physics:** Framer Motion & GSAP
+* **Styling:** Tailwind CSS (Advanced glassmorphism & volumetric glowing drop-shadows)
 
-**Prerequisites:**  Node.js
+## 🚀 Run It Locally
+Want to spin up the local server and see the code in action? 
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. **Clone the repo:**
+   ```bash
+   git clone [https://github.com/enoshdev/publicpulse.git](https://github.com/enoshdev/publicpulse.git)
