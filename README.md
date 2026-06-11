@@ -1,25 +1,25 @@
-# 🌍 PulsePath.ai 
-**The True Cost of Tomorrow.**
+# 🌍 PulsePath.ai
+**Unveiling the Hidden Global Journey.**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Project-00E5FF?style=for-the-badge)](https://publicpulse-five.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-pulsepathai.vercel.app-00FFCC?style=for-the-badge&logo=vercel)](https://pulsepathai.vercel.app/)
 
-PulsePath is a next-generation, deeply immersive 3D web application engineered to visualize the hidden global supply chains and carbon footprints of everyday products. Built with high-end glassmorphism UI and procedural WebGL geometry, it transforms complex environmental data into a breathtaking cinematic experience.
+PulsePath is an enterprise-grade, immersive 3D web application engineered to visualize complex supply chains and the true carbon footprint of everyday products. By combining procedural WebGL rendering with high-end glassmorphism UI, it transforms raw logistics data into a breathtaking, interactive cinematic experience.
 
-## ✨ Core Features
-* **Interactive 3D Aether-Core Globe:** A procedural, fully draggable wireframe Earth built with React Three Fiber.
-* **Cinematic Data Sequencing:** Staggered, Apple VisionOS-style glassmorphism cards that reveal supply chain extraction, global transit, and final carbon penalties.
-* **Real-Time Data Parsing:** Converts complex regional variance and logistics data into simple, easy-to-read metrics (e.g., converting kg of CO2 into miles driven).
-* **Bulletproof Rendering:** Engineered using ultra-clean Framer Motion and Tailwind CSS to guarantee high-FPS transitions without WebGL pipeline crashes.
+## ✨ The Experience
+* **The Aether-Core Globe:** A fully interactive, procedurally generated wireframe Earth built with React Three Fiber, featuring auto-rotation and deep space particle effects.
+* **Cinematic Data Sequencing:** Apple VisionOS-inspired glass cards fade in seamlessly as you scroll, revealing source extraction, global transit pipelines, and total environmental penalties.
+* **Real-Time Audit Engine:** Simulates complex neural audits, converting abstract carbon kilograms into simple, real-world metrics (e.g., equivalent miles driven).
+* **Zero-Lag Architecture:** Engineered with pure code geometry and Tailwind CSS to guarantee maximum FPS and smooth trackpad scrolling without WebGL pipeline crashes.
 
-## 🛠️ Tech Stack
-* **Frontend Framework:** React (Vite) + TypeScript
-* **3D Engine:** `@react-three/fiber` & `@react-three/drei`
-* **Animation & Physics:** Framer Motion & GSAP
-* **Styling:** Tailwind CSS (Advanced glassmorphism & volumetric glowing drop-shadows)
+## 🛠️ Technology Stack
+* **Core Framework:** React (Vite) + TypeScript
+* **3D Rendering:** `@react-three/fiber` & `@react-three/drei`
+* **Motion & Physics:** Framer Motion
+* **Styling & UI:** Tailwind CSS (Engineered for volumetric glow and heavy backdrop blurs)
 
 ## 🚀 Run It Locally
-Want to spin up the local server and see the code in action? 
+To spin up the development server and interact with the codebase:
 
-1. **Clone the repo:**
+1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/enoshdev/publicpulse.git](https://github.com/enoshdev/publicpulse.git)
+   git clone [https://github.com/enoshdev/pulsepath.git](https://github.com/enoshdev/pulsepath.git)
